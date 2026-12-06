@@ -45,21 +45,13 @@ The analysis highlighted a gap between customer monetisation and customer volume
 
 ## Report previews
 
-### Executive summary
+![Executive Summary](executive-summary.png)
 
-![Executive summary – Wavecon Telecom 5G analysis](assets/executive-summary.png)
+![Subscription Plan Analysis](subscription-plan-analysis.png)
 
-### Subscription plan analysis
+![City Performance](city-performance.png)
 
-![Subscription plan performance analysis](assets/subscription-plan-analysis.png)
-
-### City-level performance
-
-![City-level performance analysis](assets/city-performance.png)
-
-### Recommended strategy
-
-![Management recommendations](assets/recommendations.png)
+![Recommendations](recommendations.png)
 
 ## Recommendations
 
